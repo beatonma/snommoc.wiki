@@ -1,3 +1,3 @@
 Welcome to the snommoc wiki!
 
-[Created for API test - sorry!]
+Nothing here yet - sorry!
